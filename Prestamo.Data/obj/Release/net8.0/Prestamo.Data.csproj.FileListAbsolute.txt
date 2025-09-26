@@ -1,0 +1,15 @@
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\bin\Release\net8.0\Prestamo.Data.deps.json
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\bin\Release\net8.0\Prestamo.Data.dll
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\bin\Release\net8.0\Prestamo.Data.pdb
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\bin\Release\net8.0\Prestamo.Entidades.dll
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\bin\Release\net8.0\Prestamo.Entidades.pdb
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\Prestamo.Data.csproj.AssemblyReference.cache
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\Prestamo.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\Prestamo.Data.AssemblyInfoInputs.cache
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\Prestamo.Data.AssemblyInfo.cs
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\Prestamo.Data.csproj.CoreCompileInputs.cache
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\Prestamo.B65E97AF.Up2Date
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\Prestamo.Data.dll
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\refint\Prestamo.Data.dll
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\Prestamo.Data.pdb
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Data\obj\Release\net8.0\ref\Prestamo.Data.dll

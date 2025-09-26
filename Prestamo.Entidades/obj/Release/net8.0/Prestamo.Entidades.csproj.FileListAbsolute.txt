@@ -1,0 +1,11 @@
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\bin\Release\net8.0\Prestamo.Entidades.deps.json
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\bin\Release\net8.0\Prestamo.Entidades.dll
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\bin\Release\net8.0\Prestamo.Entidades.pdb
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\obj\Release\net8.0\Prestamo.Entidades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\obj\Release\net8.0\Prestamo.Entidades.AssemblyInfoInputs.cache
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\obj\Release\net8.0\Prestamo.Entidades.AssemblyInfo.cs
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\obj\Release\net8.0\Prestamo.Entidades.csproj.CoreCompileInputs.cache
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\obj\Release\net8.0\Prestamo.Entidades.dll
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\obj\Release\net8.0\refint\Prestamo.Entidades.dll
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\obj\Release\net8.0\Prestamo.Entidades.pdb
+C:\Users\Calixto Rodriguez\Downloads\118_SistemaPrestamo_Net8_ADO.NET_NCapas-main\SistemaPrestamo\Prestamo.Entidades\obj\Release\net8.0\ref\Prestamo.Entidades.dll
